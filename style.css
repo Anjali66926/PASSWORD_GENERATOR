@@ -1,0 +1,650 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#6a11cb,#2575fc,#00c6ff,#7b2ff7);
+    background-size:400% 400%;
+    animation:gradient 12s ease infinite;
+    padding:30px;
+}
+
+@keyframes gradient{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    backdrop-filter:blur(5px);
+    z-index:-1;
+}
+
+.container{
+
+    width:900px;
+    max-width:100%;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    box-shadow:0 25px 50px rgba(0,0,0,.35);
+
+}
+
+.header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.header h1{
+
+color:white;
+
+font-size:30px;
+
+font-weight:700;
+
+}
+
+.header h1 i{
+
+margin-right:10px;
+
+color:#FFD700;
+
+}
+
+#themeBtn{
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+font-size:22px;
+
+cursor:pointer;
+
+background:white;
+
+transition:.4s;
+
+}
+
+#themeBtn:hover{
+
+transform:rotate(180deg);
+
+}
+
+.passwordBox{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:25px;
+
+}
+
+.passwordBox input{
+
+flex:1;
+
+height:60px;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+padding:0 20px;
+
+font-size:20px;
+
+background:rgba(255,255,255,.18);
+
+color:white;
+
+}
+
+.passwordBox input::placeholder{
+
+color:#ddd;
+
+}
+
+.passwordBox button{
+
+width:60px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+font-size:22px;
+
+background:#ffffff;
+
+transition:.3s;
+
+}
+
+.passwordBox button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+
+.generate{
+
+margin-top:25px;
+
+width:100%;
+
+height:60px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:20px;
+
+font-weight:600;
+
+cursor:pointer;
+
+background:#00d084;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.generate:hover{
+
+background:#00b36b;
+
+transform:translateY(-3px);
+
+}
+
+.strengthSection{
+
+margin:25px 0;
+
+}
+
+.strengthBar{
+
+height:12px;
+
+width:100%;
+
+background:#ddd;
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+#strengthFill{
+
+width:0;
+
+height:100%;
+
+background:red;
+
+transition:.5s;
+
+}
+
+#strengthText{
+
+margin-top:12px;
+
+font-size:18px;
+
+font-weight:600;
+
+color:white;
+
+}
+
+.settings{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:18px;
+
+}
+
+.setting{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.12);
+
+padding:15px;
+
+border-radius:12px;
+
+color:white;
+
+}
+
+.setting input[type="checkbox"]{
+
+width:22px;
+
+height:22px;
+
+cursor:pointer;
+
+}
+
+.setting input[type="text"]{
+
+width:130px;
+
+padding:8px;
+
+border:none;
+
+outline:none;
+
+border-radius:8px;
+
+}
+
+.setting input[type="range"]{
+
+width:160px;
+
+}
+
+#lengthValue{
+
+margin-left:12px;
+
+font-weight:600;
+
+}
+.info{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.15);
+
+padding:20px;
+
+border-radius:15px;
+
+text-align:center;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.card h3{
+
+margin-bottom:10px;
+
+}
+
+.stats{
+
+margin-top:35px;
+
+background:rgba(255,255,255,.12);
+
+padding:20px;
+
+border-radius:15px;
+
+color:white;
+
+}
+
+.stats h2{
+
+margin-bottom:15px;
+
+}
+
+.stats p{
+
+margin:10px 0;
+
+font-size:17px;
+
+}
+
+.history,
+.favorites{
+
+margin-top:35px;
+
+background:rgba(255,255,255,.12);
+
+padding:20px;
+
+border-radius:15px;
+
+color:white;
+
+}
+
+.history h2,
+.favorites h2{
+
+margin-bottom:15px;
+
+}
+
+.history ul,
+.favorites ul{
+
+list-style:none;
+
+max-height:180px;
+
+overflow-y:auto;
+
+}
+
+.history li,
+.favorites li{
+
+padding:12px;
+
+margin-bottom:10px;
+
+background:rgba(255,255,255,.1);
+
+border-radius:10px;
+
+word-break:break-all;
+
+}
+
+.buttons{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+
+}
+
+.buttons button{
+
+padding:15px;
+
+border:none;
+
+border-radius:12px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+background:#2575fc;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.buttons button:hover{
+
+transform:translateY(-4px);
+
+background:#0b5ed7;
+
+}
+
+.qrSection{
+
+margin-top:40px;
+
+text-align:center;
+
+color:white;
+
+}
+
+#qrcode{
+
+margin-top:20px;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+#toast{
+
+position:fixed;
+
+bottom:30px;
+
+right:30px;
+
+background:#00b894;
+
+color:white;
+
+padding:15px 25px;
+
+border-radius:10px;
+
+font-weight:600;
+
+opacity:0;
+
+pointer-events:none;
+
+transition:.4s;
+
+}
+
+#toast.show{
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+
+body.dark{
+
+background:#111827;
+
+}
+
+body.dark .container{
+
+background:rgba(17,24,39,.92);
+
+}
+
+body.dark input{
+
+background:#1f2937;
+
+color:white;
+
+}
+
+body.dark .setting{
+
+background:#1f2937;
+
+}
+
+body.dark .card,
+
+body.dark .stats,
+
+body.dark .history,
+
+body.dark .favorites{
+
+background:#1f2937;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+padding:20px;
+
+}
+
+.settings{
+
+grid-template-columns:1fr;
+
+}
+
+.info{
+
+grid-template-columns:1fr;
+
+}
+
+.buttons{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.header h1{
+
+font-size:22px;
+
+}
+
+.passwordBox{
+
+flex-direction:column;
+
+}
+
+.passwordBox button{
+
+width:100%;
+
+height:55px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.buttons{
+
+grid-template-columns:1fr;
+
+}
+
+.header{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.header h1{
+
+text-align:center;
+
+}
+
+}

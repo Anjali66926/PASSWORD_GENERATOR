@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Password Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>
+                <i class="fa-solid fa-shield-halved"></i>
+                Advanced Password Generator
+            </h1>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </div>
+
+        <div class="passwordBox">
+
+            <input
+                type="password"
+                id="password"
+                readonly
+                placeholder="Click Generate Password">
+
+            <button id="showBtn">
+                <i class="fa-solid fa-eye"></i>
+            </button>
+
+            <button id="copyBtn">
+                <i class="fa-solid fa-copy"></i>
+            </button>
+
+        </div>
+
+        <div class="strengthSection">
+
+            <div class="strengthBar">
+                <div id="strengthFill"></div>
+            </div>
+
+            <div id="strengthText">
+                Password Strength
+            </div>
+
+        </div>
+
+        <div class="settings">
+
+            <div class="setting">
+
+                <label>Password Length</label>
+
+                <div>
+
+                    <input
+                        type="range"
+                        id="length"
+                        min="6"
+                        max="50"
+                        value="16">
+
+                    <span id="lengthValue">16</span>
+
+                </div>
+
+            </div>
+
+            <div class="setting">
+
+                <label>Uppercase</label>
+
+                <input
+                    type="checkbox"
+                    id="uppercase"
+                    checked>
+
+            </div>
+
+            <div class="setting">
+
+                <label>Lowercase</label>
+
+                <input
+                    type="checkbox"
+                    id="lowercase"
+                    checked>
+
+            </div>
+
+            <div class="setting">
+
+                <label>Numbers</label>
+
+                <input
+                    type="checkbox"
+                    id="numbers"
+                    checked>
+
+            </div>
+
+            <div class="setting">
+
+                <label>Symbols</label>
+
+                <input
+                    type="checkbox"
+                    id="symbols"
+                    checked>
+
+            </div>
+
+            <div class="setting">
+
+                <label>No Similar Characters</label>
+
+                <input
+                    type="checkbox"
+                    id="similar">
+
+            </div>
+
+            <div class="setting">
+
+                <label>No Duplicate Characters</label>
+
+                <input
+                    type="checkbox"
+                    id="duplicate">
+
+            </div>
+
+            <div class="setting">
+
+                <label>Exclude Characters</label>
+
+                <input
+                    type="text"
+                    id="exclude"
+                    placeholder="abc123">
+
+            </div>
+
+        </div>
+
+        <button id="generateBtn" class="generate">
+            <i class="fa-solid fa-bolt"></i>
+            Generate Password
+        </button>
+
+        <div class="info">
+
+            <div class="card">
+                <h3>Entropy</h3>
+                <p id="entropy">0 bits</p>
+            </div>
+
+            <div class="card">
+                <h3>Crack Time</h3>
+                <p id="crackTime">Unknown</p>
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <h2>Password Statistics</h2>
+
+            <p>Uppercase : <span id="upperCount">0</span></p>
+
+            <p>Lowercase : <span id="lowerCount">0</span></p>
+
+            <p>Numbers : <span id="numberCount">0</span></p>
+
+            <p>Symbols : <span id="symbolCount">0</span></p>
+
+        </div>
+
+        <div class="history">
+
+            <h2>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Password History
+            </h2>
+
+            <ul id="historyList"></ul>
+
+        </div>
+
+        <div class="favorites">
+
+            <h2>
+                <i class="fa-solid fa-star"></i>
+                Favorites
+            </h2>
+
+            <ul id="favoriteList"></ul>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="saveBtn">
+                <i class="fa-solid fa-star"></i>
+                Save
+            </button>
+
+            <button id="txtBtn">
+                <i class="fa-solid fa-file"></i>
+                TXT
+            </button>
+
+            <button id="csvBtn">
+                <i class="fa-solid fa-file-csv"></i>
+                CSV
+            </button>
+
+            <button id="clearHistory">
+                <i class="fa-solid fa-trash"></i>
+                Clear History
+            </button>
+
+        </div>
+
+        <div class="qrSection">
+
+            <h2>
+                <i class="fa-solid fa-qrcode"></i>
+                QR Code
+            </h2>
+
+            <div id="qrcode"></div>
+
+        </div>
+
+    </div>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
